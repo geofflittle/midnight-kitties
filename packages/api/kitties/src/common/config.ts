@@ -189,9 +189,9 @@ export class StandaloneConfig implements Config {
 
 export class TestnetRemoteConfig implements Config {
   logDir = pathUtils.resolve(currentDir, '..', 'logs', 'testnet-remote', `${new Date().toISOString()}.log`);
-  indexer = 'https://indexer.testnet-02.midnight.network/api/v1/graphql';
-  indexerWS = 'wss://indexer.testnet-02.midnight.network/api/v1/graphql/ws';
-  node = 'https://rpc.testnet-02.midnight.network';
+  indexer = 'https://indexer.preview.midnight.network/api/v3/graphql';
+  indexerWS = 'wss://indexer.preview.midnight.network/api/v3/graphql/ws';
+  node = 'https://rpc.preview.midnight.network';
   proofServer = 'http://127.0.0.1:6300';
   constructor() {
     setNetworkId(NetworkId.TestNet);
@@ -231,8 +231,8 @@ export class BrowserStandaloneConfig implements BrowserConfig {
 }
 
 export class BrowserTestnetRemoteConfig implements BrowserConfig {
-  indexer = 'https://indexer.testnet-02.midnight.network/api/v1/graphql';
-  indexerWS = 'wss://indexer.testnet-02.midnight.network/api/v1/graphql/ws';
+  indexer = 'https://indexer.preview.midnight.network/api/v3/graphql';
+  indexerWS = 'wss://indexer.preview.midnight.network/api/v3/graphql/ws';
   proofServer = 'http://127.0.0.1:6300';
   networkId = NetworkId.TestNet;
   loggingLevel = 'trace';

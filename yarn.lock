@@ -631,6 +631,15 @@
     "@types/object-inspect" "^1.8.1"
     object-inspect "^1.12.3"
 
+"@midnight-ntwrk/compact-runtime@^0.9.0":
+  version "0.9.0"
+  resolved "https://registry.yarnpkg.com/@midnight-ntwrk/compact-runtime/-/compact-runtime-0.9.0.tgz#2b0eb0d3f4dd3b95f152996608c08f3460e2b340"
+  integrity sha512-Dsms+SWRWlaTIay4SO7ITxTJvo8lgEKkMss+dQnIZDnEoCEO5lHTSj4TckBAvyYSWm4KElN3tir/MVm5hHgfDA==
+  dependencies:
+    "@midnight-ntwrk/onchain-runtime" "^0.3.0"
+    "@types/object-inspect" "^1.8.1"
+    object-inspect "^1.12.3"
+
 "@midnight-ntwrk/dapp-connector-api@^3.0.0":
   version "3.0.0"
   resolved "https://registry.yarnpkg.com/@midnight-ntwrk/dapp-connector-api/-/dapp-connector-api-3.0.0.tgz#70cc3abbefd1b339194a30b4dd2c0f76c5dd65cf"
